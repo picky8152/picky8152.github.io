@@ -1,0 +1,28 @@
+@font-face {
+  font-family: "M PLUS 1";
+  src: url("/mplus-extralight.ttf") format("truetype");
+  font-weight: 200;
+  font-display: swap;
+}
+
+pikki-site-header {
+  display: grid;
+  place-items: center;
+  min-height: 60px;
+  padding: 8px 16px;
+  color: #104f38;
+  background: #def6cb;
+}
+
+pikki-site-header .pikki-title {
+  color: inherit;
+  font: 200 clamp(1.4rem, 5vw, 2rem)/1.35 "M PLUS 1", sans-serif;
+  font-synthesis: none;
+  letter-spacing: .015em;
+  text-decoration: none;
+}
+
+pikki-site-header :focus-visible {
+  outline: 2px solid #104f38;
+  outline-offset: 2px;
+}
